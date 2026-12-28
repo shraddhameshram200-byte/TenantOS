@@ -1,0 +1,103 @@
+
+/* =================================
+   TENANTOS - GLOBAL DESIGN SYSTEM
+================================= */
+
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+
+  color: #172033;
+  background: #f5f7fb;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  color-scheme: light;
+
+  --primary: #3157d5;
+  --primary-dark: #172554;
+  --page-bg: #f5f7fb;
+  --surface: #ffffff;
+  --text-primary: #172033;
+  --text-secondary: #718096;
+  --border: #e8edf4;
+  --success: #159b69;
+  --radius: 12px;
+  --shadow: 0 4px 18px rgba(25, 42, 70, 0.05);
+}
+
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ROOT APPLICATION */
+
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  text-align: left;
+  border: none;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4 {
+  font-family: inherit;
+  color: var(--text-primary);
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+p {
+  margin: 0;
+}
+
+/* BUTTONS */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* INPUTS */
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+/* LINKS */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 13px;
+  }
+}
